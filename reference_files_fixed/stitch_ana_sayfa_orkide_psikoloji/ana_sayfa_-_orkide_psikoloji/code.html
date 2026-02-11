@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ana Sayfa - Orkide Psikoloji</title>
+<!-- Fonts and Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#5c3a5f",
+                        "secondary": "#4B6B68",
+                        "background-light": "#F6F4F7",
+                        "background-dark": "#1b171b",
+                        "text-main": "#151315",
+                        "text-muted": "#7a6f7b",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.375rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(92, 58, 95, 0.05)',
+                        'card': '0 2px 10px rgba(0, 0, 0, 0.03)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for better aesthetic */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F6F4F7;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d1cbd1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #5c3a5f;
+        }
+        
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 300,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark text-text-main font-display antialiased overflow-x-hidden">
+<!-- Sticky Header -->
+<header class="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-md border-b border-[#f3f2f3] dark:bg-background-dark/90 dark:border-white/10">
+<div class="px-4 md:px-10 py-3 max-w-[1280px] mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 text-primary bg-primary/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">local_florist</span>
+</div>
+<h2 class="text-text-main dark:text-white text-lg font-bold tracking-tight">Orkide Psikoloji</h2>
+</div>
+<nav class="hidden md:flex flex-1 justify-center gap-8">
+<a class="text-text-main dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="#">Anasayfa</a>
+<a class="text-text-main dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="#">Hizmetler</a>
+<a class="text-text-main dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="#">Hakkımızda</a>
+<a class="text-text-main dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="#">Blog</a>
+<a class="text-text-main dark:text-gray-200 text-sm font-medium hover:text-primary transition-colors" href="#">İletişim</a>
+</nav>
+<div>
+<button class="flex items-center justify-center rounded-lg h-10 px-5 bg-primary hover:bg-primary/90 transition-colors text-white text-sm font-bold shadow-soft">
+<span class="truncate">Randevu Al</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full">
+<!-- Hero Section -->
+<section class="relative w-full overflow-hidden">
+<!-- Abstract Background Decoration -->
+<div class="absolute -top-20 -right-20 w-[600px] h-[600px] bg-primary/5 rounded-full blur-3xl -z-10"></div>
+<div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-secondary/5 rounded-full blur-3xl -z-10"></div>
+<div class="layout-container px-4 md:px-10 lg:px-40 py-12 md:py-20 flex justify-center">
+<div class="layout-content-container flex flex-col max-w-[1280px] w-full">
+<div class="@container">
+<div class="flex flex-col-reverse lg:flex-row gap-12 items-center">
+<!-- Text Content -->
+<div class="flex flex-col gap-8 flex-1 text-center lg:text-left">
+<div class="flex flex-col gap-4">
+<div class="inline-flex items-center gap-2 self-center lg:self-start bg-white border border-secondary/20 px-3 py-1 rounded-full w-fit shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span class="text-secondary text-xs font-semibold tracking-wide uppercase">Profesyonel Destek</span>
+</div>
+<h1 class="text-text-main dark:text-white text-4xl lg:text-5xl xl:text-6xl font-black leading-[1.1] tracking-tight">
+                                        Ruh sağlığınız için <span class="text-primary">güvenli</span> ve <span class="text-secondary">profesyonel</span> bir alan
+                                    </h1>
+<p class="text-text-muted dark:text-gray-400 text-lg lg:text-xl font-light leading-relaxed max-w-[600px] mx-auto lg:mx-0">
+                                        Bilimsel yaklaşımlar ve etik değerler ışığında, kendinizi keşfetme yolculuğunuzda yanınızdayız.
+                                    </p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+<button class="flex items-center justify-center rounded-lg h-12 px-8 bg-secondary text-white text-base font-bold shadow-lg shadow-secondary/20 hover:bg-secondary/90 transition-all transform hover:-translate-y-0.5">
+                                        Hizmetleri İncele
+                                    </button>
+<button class="flex items-center justify-center rounded-lg h-12 px-8 bg-white border border-gray-200 text-text-main text-base font-medium hover:bg-gray-50 transition-colors">
+                                        Bize Ulaşın
+                                    </button>
+</div>
+</div>
+<!-- Image -->
+<div class="w-full lg:w-1/2 flex justify-center lg:justify-end">
+<div class="relative w-full max-w-[500px] aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent mix-blend-overlay z-10"></div>
+<div class="w-full h-full bg-cover bg-center" data-alt="Abstract soft focus of orchid petals and calming nature tones" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCqXQDVkX2yx9_JNXKspPCFo0i6n_t1MbbYCXNIsNsDazqU9TpGZCHxIU-iKUIR0ahZz1UuiNQf52U8K-73djiaGZuT3MajmX6OQAAyYq5tvuE6zGcGBjYGfORznVjrrJGew-j4faKPeYW4hOiyV9JzEGANMII58uTSJSgH30XYR6S_uoNUYNu1q_YP9ikRUPpTLY1Utce5nZq76HQCKtQIByj9L6CwwydR4dcRsr9f9Dk1vnnVVimj61Na4uoJ3FJ0BcDd7mLRLbaQ');">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Strip (Chips) -->
+<section class="border-y border-gray-100 bg-white dark:bg-white/5">
+<div class="px-4 md:px-10 py-6 flex justify-center">
+<div class="flex flex-wrap gap-4 justify-center items-center max-w-[960px]">
+<!-- Chip 1 -->
+<div class="flex h-10 items-center justify-center gap-x-2 rounded-full bg-secondary/10 px-5 border border-secondary/10">
+<span class="material-symbols-outlined text-secondary text-[20px]">balance</span>
+<p class="text-secondary text-sm font-medium">Etik Değerler</p>
+</div>
+<!-- Chip 2 -->
+<div class="flex h-10 items-center justify-center gap-x-2 rounded-full bg-secondary/10 px-5 border border-secondary/10">
+<span class="material-symbols-outlined text-secondary text-[20px]">lock</span>
+<p class="text-secondary text-sm font-medium">Mahremiyet</p>
+</div>
+<!-- Chip 3 -->
+<div class="flex h-10 items-center justify-center gap-x-2 rounded-full bg-secondary/10 px-5 border border-secondary/10">
+<span class="material-symbols-outlined text-secondary text-[20px]">psychology</span>
+<p class="text-secondary text-sm font-medium">Uzman Kadro</p>
+</div>
+<!-- Chip 4 -->
+<div class="flex h-10 items-center justify-center gap-x-2 rounded-full bg-secondary/10 px-5 border border-secondary/10">
+<span class="material-symbols-outlined text-secondary text-[20px]">laptop_mac</span>
+<p class="text-secondary text-sm font-medium">Online Terapi</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="px-4 md:px-10 lg:px-40 py-20 flex justify-center">
+<div class="max-w-[1280px] w-full flex flex-col gap-10">
+<div class="flex flex-col gap-2 md:flex-row md:items-end md:justify-between px-4">
+<div>
+<h2 class="text-text-main dark:text-white text-3xl font-bold tracking-tight">Hizmetlerimiz</h2>
+<p class="text-text-muted mt-2 text-lg">Size özel çözümler ve terapiler.</p>
+</div>
+<a class="text-primary font-semibold text-sm hover:underline flex items-center gap-1" href="#">
+                        Tümünü Gör <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="group flex flex-col gap-4 rounded-xl bg-white dark:bg-[#252025] p-8 shadow-card hover:shadow-soft transition-all duration-300 border border-transparent hover:border-primary/20">
+<div class="size-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">person</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-main dark:text-white text-xl font-bold">Bireysel Terapi</h3>
+<p class="text-text-muted dark:text-gray-400 text-sm leading-relaxed">
+                                Kişisel farkındalık, kaygı yönetimi ve duygusal denge için birebir profesyonel görüşmeler.
+                            </p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group flex flex-col gap-4 rounded-xl bg-white dark:bg-[#252025] p-8 shadow-card hover:shadow-soft transition-all duration-300 border border-transparent hover:border-primary/20">
+<div class="size-12 rounded-lg bg-secondary/10 flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">diversity_3</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-main dark:text-white text-xl font-bold">Çift Terapisi</h3>
+<p class="text-text-muted dark:text-gray-400 text-sm leading-relaxed">
+                                İletişim problemlerini çözmek ve ilişki dinamiklerini güçlendirmek için güvenli bir ortam.
+                            </p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group flex flex-col gap-4 rounded-xl bg-white dark:bg-[#252025] p-8 shadow-card hover:shadow-soft transition-all duration-300 border border-transparent hover:border-primary/20">
+<div class="size-12 rounded-lg bg-orange-500/10 flex items-center justify-center text-orange-500 group-hover:bg-orange-500 group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">sentiment_satisfied</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-main dark:text-white text-xl font-bold">Ergen Psikolojisi</h3>
+<p class="text-text-muted dark:text-gray-400 text-sm leading-relaxed">
+                                Gençlerin gelişim süreçlerinde karşılaştıkları zorluklara yönelik destekleyici yaklaşımlar.
+                            </p>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group flex flex-col gap-4 rounded-xl bg-white dark:bg-[#252025] p-8 shadow-card hover:shadow-soft transition-all duration-300 border border-transparent hover:border-primary/20">
+<div class="size-12 rounded-lg bg-blue-500/10 flex items-center justify-center text-blue-500 group-hover:bg-blue-500 group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">psychology_alt</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-main dark:text-white text-xl font-bold">Bilişsel Davranışçı Terapi</h3>
+<p class="text-text-muted dark:text-gray-400 text-sm leading-relaxed">
+                                Düşünce ve davranış kalıplarını anlayarak daha sağlıklı başa çıkma mekanizmaları geliştirin.
+                            </p>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="group flex flex-col gap-4 rounded-xl bg-white dark:bg-[#252025] p-8 shadow-card hover:shadow-soft transition-all duration-300 border border-transparent hover:border-primary/20">
+<div class="size-12 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-500 group-hover:bg-emerald-500 group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">spa</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-main dark:text-white text-xl font-bold">Mindfulness</h3>
+<p class="text-text-muted dark:text-gray-400 text-sm leading-relaxed">
+                                Anı yaşama becerisi ve stres azaltma teknikleri ile zihinsel dinginliğe ulaşın.
+                            </p>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="group flex flex-col gap-4 rounded-xl bg-white dark:bg-[#252025] p-8 shadow-card hover:shadow-soft transition-all duration-300 border border-transparent hover:border-primary/20">
+<div class="size-12 rounded-lg bg-purple-500/10 flex items-center justify-center text-purple-500 group-hover:bg-purple-500 group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">child_care</span>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="text-text-main dark:text-white text-xl font-bold">Oyun Terapisi</h3>
+<p class="text-text-muted dark:text-gray-400 text-sm leading-relaxed">
+                                Çocukların duygusal dünyasını oyun yoluyla ifade etmelerine ve iyileşmelerine destek.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Section -->
+<section class="bg-white dark:bg-[#252025] py-20 px-4 md:px-10 lg:px-40">
+<div class="max-w-[1280px] w-full mx-auto flex flex-col gap-12">
+<div class="text-center">
+<h2 class="text-text-main dark:text-white text-3xl font-bold tracking-tight">Nasıl İlerliyor?</h2>
+<p class="text-text-muted mt-2 max-w-2xl mx-auto">Terapi yolculuğunuzda sizi nelerin beklediğini şeffaflıkla paylaşıyoruz.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+<!-- Connector Line (Desktop Only) -->
+<div class="hidden md:block absolute top-12 left-[16%] right-[16%] h-0.5 bg-gray-100 dark:bg-gray-800 z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col items-center text-center gap-4">
+<div class="size-24 rounded-full bg-background-light dark:bg-background-dark border-4 border-white dark:border-[#252025] flex items-center justify-center shadow-soft">
+<span class="material-symbols-outlined text-primary text-4xl">contact_mail</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-text-main dark:text-white mb-2">1. İletişim ve Başvuru</h3>
+<p class="text-sm text-text-muted px-4">Web sitemizden veya telefonla randevu talebinizi oluşturun. Size en uygun zamanı belirleyelim.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col items-center text-center gap-4">
+<div class="size-24 rounded-full bg-background-light dark:bg-background-dark border-4 border-white dark:border-[#252025] flex items-center justify-center shadow-soft">
+<span class="material-symbols-outlined text-secondary text-4xl">clinical_notes</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-text-main dark:text-white mb-2">2. Ön Değerlendirme</h3>
+<p class="text-sm text-text-muted px-4">İlk görüşmede ihtiyaçlarınızı ve beklentilerinizi dinleyerek size özel bir yol haritası çıkarıyoruz.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col items-center text-center gap-4">
+<div class="size-24 rounded-full bg-background-light dark:bg-background-dark border-4 border-white dark:border-[#252025] flex items-center justify-center shadow-soft">
+<span class="material-symbols-outlined text-primary text-4xl">healing</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-text-main dark:text-white mb-2">3. Terapi Süreci</h3>
+<p class="text-sm text-text-muted px-4">Belirlenen aralıklarla yapılan seanslarla iyileşme ve farkındalık yolculuğuna başlıyoruz.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Doctor/Credentials Section -->
+<section class="py-20 px-4 md:px-10 lg:px-40 flex justify-center">
+<div class="max-w-[1024px] w-full bg-white dark:bg-[#252025] rounded-2xl shadow-xl overflow-hidden flex flex-col md:flex-row">
+<div class="w-full md:w-2/5 relative h-[400px] md:h-auto">
+<div class="w-full h-full bg-cover bg-center" data-alt="Professional portrait of a female psychiatrist looking friendly and approachable" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCqcskEfWoQMvh_z0uUJpYmg9iNJ_2k25efmyQwPJdxaNgL5cXbjBTbRiPT8Eg_aNL8hk7OgNHxFMHyg-CTacoWG2rCqn-9x0rxYydrRZdG9MXzpm_B5AHdnIqVAnEr1tdpxAL0xiABztDQf38bZoaujYSwd0wXU4Od8RAwYagw9lm8cBVyd5vTyg9aj7q-MR8ANPS2NekQji8GPVhxaKmFBJoNydLUe80t-PZMG9PHraXPd9noXlX2omFl67ukrcROPZrwLcHbLzNd');">
+</div>
+</div>
+<div class="w-full md:w-3/5 p-8 md:p-12 flex flex-col justify-center gap-6">
+<div>
+<span class="text-secondary font-bold tracking-wider text-xs uppercase mb-2 block">Kurucu Psikolog</span>
+<h2 class="text-3xl font-bold text-text-main dark:text-white mb-1">Uzm. Psk. Zeynep Kaya</h2>
+<p class="text-text-muted italic">Klinik Psikolog</p>
+</div>
+<p class="text-text-main dark:text-gray-300 leading-relaxed">
+                         "Her bireyin hikayesi biriciktir ve duyulmayı hak eder. 15 yılı aşkın klinik deneyimimle, danışanlarımın iç dünyalarına yaptıkları yolculukta onlara güvenli bir rehberlik sunmayı amaçlıyorum. Orkide Psikoloji'de önceliğimiz, insan onuruna yakışır, etik ve bilimsel bir tedavi sürecidir."
+                     </p>
+<div class="flex gap-8 pt-4 border-t border-gray-100 dark:border-gray-700">
+<div>
+<p class="text-2xl font-bold text-primary">15+</p>
+<p class="text-xs text-text-muted uppercase tracking-wide">Yıl Deneyim</p>
+</div>
+<div>
+<p class="text-2xl font-bold text-primary">5000+</p>
+<p class="text-xs text-text-muted uppercase tracking-wide">Seans</p>
+</div>
+<div>
+<p class="text-2xl font-bold text-primary">%98</p>
+<p class="text-xs text-text-muted uppercase tracking-wide">Memnuniyet</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-secondary text-white py-12">
+<div class="px-4 md:px-10 lg:px-40 max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-10">
+<div class="md:col-span-1">
+<div class="flex items-center gap-2 mb-4">
+<div class="size-6 bg-white/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-sm">local_florist</span>
+</div>
+<h3 class="font-bold text-xl">Orkide Psikoloji</h3>
+</div>
+<p class="text-white/80 text-sm leading-relaxed">
+                        Ruh sağlığınız için güvenli liman. Modern terapiler ve uzman kadromuzla yanınızdayız.
+                    </p>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-4">Hızlı Bağlantılar</h4>
+<ul class="flex flex-col gap-2 text-sm text-white/80">
+<li><a class="hover:text-white transition-colors" href="#">Anasayfa</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Hizmetlerimiz</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Ekibimiz</a></li>
+<li><a class="hover:text-white transition-colors" href="#">SSS</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-4">İletişim</h4>
+<ul class="flex flex-col gap-3 text-sm text-white/80">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-lg mt-0.5">location_on</span>
+<span>Nişantaşı Mah. Valikonağı Cad.<br/>No: 12/4 Şişli, İstanbul</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">call</span>
+<span>+90 212 123 45 67</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">mail</span>
+<span>iletisim@orkidepsikoloji.com</span>
+</li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-4">Bülten</h4>
+<p class="text-white/80 text-sm mb-4">Güncel blog yazıları ve duyurular için abone olun.</p>
+<div class="flex gap-2">
+<input class="bg-white/10 border border-white/20 rounded px-3 py-2 text-sm text-white placeholder-white/50 w-full focus:outline-none focus:bg-white/20" placeholder="E-posta adresiniz" type="email"/>
+<button class="bg-white text-secondary font-bold rounded px-4 py-2 text-sm hover:bg-gray-100 transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="px-4 md:px-10 lg:px-40 max-w-[1280px] mx-auto mt-12 pt-8 border-t border-white/10 text-center md:text-left flex flex-col md:flex-row justify-between items-center text-xs text-white/60">
+<p>© 2023 Orkide Psikoloji. Tüm hakları saklıdır.</p>
+<div class="flex gap-4 mt-4 md:mt-0">
+<a class="hover:text-white" href="#">Gizlilik Politikası</a>
+<a class="hover:text-white" href="#">KVKK Aydınlatma Metni</a>
+</div>
+</div>
+</footer>
+</main>
+</body></html>

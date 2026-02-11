@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Yasal Metinler ve KVKK - Orkide Psikoloji</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ef39b2",
+                        "background-light": "#f8f6f7",
+                        "background-dark": "#22101c",
+                        "text-dark": "#181116",
+                        "text-light": "#f4f0f3",
+                        "muted": "#89617c"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        html { scroll-behavior: smooth; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen bg-background-light dark:bg-background-dark text-text-dark dark:text-text-light font-display antialiased selection:bg-primary/20 selection:text-primary transition-colors duration-300">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 w-full bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-gray-100 dark:border-gray-800">
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16 sm:h-20">
+<!-- Logo -->
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-8 sm:size-10 bg-primary/10 rounded-full text-primary">
+<span class="material-symbols-outlined text-2xl">psychology_alt</span>
+</div>
+<h2 class="text-text-dark dark:text-white text-lg sm:text-xl font-bold tracking-tight">Orkide Psikoloji</h2>
+</div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center gap-8">
+<nav class="flex gap-6">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Ana Sayfa</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Hizmetler</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Ekibimiz</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">İletişim</a>
+</nav>
+<button class="bg-primary hover:bg-primary/90 text-white text-sm font-bold py-2.5 px-5 rounded-lg transition-all shadow-lg shadow-primary/20">
+                        Randevu Al
+                    </button>
+</div>
+<!-- Mobile Menu Button -->
+<button class="md:hidden p-2 text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Layout -->
+<div class="flex-1 w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Sidebar Navigation (Sticky) -->
+<aside class="hidden lg:block lg:col-span-3">
+<div class="sticky top-28 space-y-8">
+<div class="bg-white dark:bg-[#2a1625] rounded-2xl p-6 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="mb-6">
+<h3 class="text-lg font-bold text-text-dark dark:text-white mb-1">İçindekiler</h3>
+<p class="text-xs text-muted">Bölümler arası hızlı geçiş</p>
+</div>
+<nav class="space-y-1">
+<a class="group flex items-center gap-3 px-3 py-2.5 rounded-lg bg-primary/5 text-primary font-medium transition-all" href="#kvkk">
+<span class="material-symbols-outlined text-[20px]">description</span>
+<span class="text-sm">KVKK Metni</span>
+</a>
+<a class="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-white/5 hover:text-primary dark:hover:text-primary transition-all" href="#gizlilik">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+<span class="text-sm">Gizlilik Politikası</span>
+</a>
+<a class="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-white/5 hover:text-primary dark:hover:text-primary transition-all" href="#cerez">
+<span class="material-symbols-outlined text-[20px]">cookie</span>
+<span class="text-sm">Çerez Politikası</span>
+</a>
+<a class="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-white/5 hover:text-primary dark:hover:text-primary transition-all" href="#kosullar">
+<span class="material-symbols-outlined text-[20px]">gavel</span>
+<span class="text-sm">Kullanım Koşulları</span>
+</a>
+<a class="group flex items-center gap-3 px-3 py-2.5 rounded-lg text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-white/5 hover:text-primary dark:hover:text-primary transition-all" href="#iletisim">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+<span class="text-sm">Veri İletişimi</span>
+</a>
+</nav>
+</div>
+<!-- Contact Card Mini -->
+<div class="bg-primary/5 dark:bg-white/5 rounded-2xl p-6 border border-primary/10">
+<span class="material-symbols-outlined text-primary text-3xl mb-3">support_agent</span>
+<h4 class="font-bold text-sm text-text-dark dark:text-white mb-2">Sorularınız mı var?</h4>
+<p class="text-xs text-muted mb-4 leading-relaxed">Verilerinizle ilgili her türlü sorunuz için bize ulaşabilirsiniz.</p>
+<a class="text-xs font-bold text-primary hover:underline" href="mailto:info@orkidepsikoloji.com">info@orkidepsikoloji.com →</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="lg:col-span-9 flex flex-col gap-10">
+<!-- Page Header -->
+<div class="space-y-4 border-b border-gray-100 dark:border-gray-800 pb-8">
+<div class="flex flex-col gap-3">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-900/20 text-blue-600 dark:text-blue-300 text-xs font-bold w-fit">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+                             Yasal Bilgilendirme
+                        </span>
+<h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-text-dark dark:text-white tracking-tight leading-tight">Yasal Metinler ve KVKK</h1>
+<p class="text-muted text-lg max-w-2xl leading-relaxed">
+                            Kişisel verilerinizin güvenliği ve gizliliği bizim için en önemli önceliktir. Aşağıda yasal haklarınız, veri işleme süreçlerimiz ve politikalarımız hakkında detaylı ve şeffaf bilgi bulabilirsiniz.
+                        </p>
+</div>
+<div class="flex items-center gap-2 text-sm text-muted pt-2">
+<span class="material-symbols-outlined text-[18px]">update</span>
+<span>Son güncelleme: 15 Ekim 2023</span>
+</div>
+</div>
+<!-- Sections -->
+<div class="space-y-16">
+<!-- KVKK Section -->
+<section class="scroll-mt-32" id="kvkk">
+<div class="flex items-center gap-3 mb-6">
+<div class="p-2 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined">description</span>
+</div>
+<h2 class="text-2xl font-bold text-text-dark dark:text-white">KVKK Aydınlatma Metni</h2>
+</div>
+<div class="prose prose-lg prose-slate dark:prose-invert max-w-none text-gray-600 dark:text-gray-300">
+<p>
+                                Orkide Psikoloji olarak, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") uyarınca, veri sorumlusu sıfatıyla, kişisel verilerinizi aşağıda açıklanan amaçlar kapsamında; hukuka ve dürüstlük kurallarına uygun bir şekilde işleyebilecek, kaydedebilecek, saklayabilecek, sınıflandırabilecek, güncelleyebilecek ve mevzuatın izin verdiği hallerde üçüncü kişilere açıklayabilecek ve/veya devredebileceğiz.
+                            </p>
+<h3 class="text-lg font-bold text-text-dark dark:text-white mt-6 mb-3">Kişisel Verilerin İşlenme Amaçları</h3>
+<ul class="list-disc pl-5 space-y-2 marker:text-primary">
+<li>Psikolojik danışmanlık hizmetlerinin planlanması ve icrası.</li>
+<li>Randevu oluşturma, hatırlatma ve teyit süreçlerinin yürütülmesi.</li>
+<li>Hasta/Danışan kayıtlarının oluşturulması ve takibi.</li>
+<li>Yasal yükümlülüklerin yerine getirilmesi ve yetkili kurum/kuruluşlara bilgi verilmesi.</li>
+<li>Hizmet kalitesinin artırılmasına yönelik analizlerin yapılması.</li>
+</ul>
+<h3 class="text-lg font-bold text-text-dark dark:text-white mt-6 mb-3">Kişisel Verilerin Toplanma Yöntemi</h3>
+<p>
+                                Kişisel verileriniz; internet sitemiz, telefon görüşmeleri, e-posta yazışmaları ve ofisimizdeki fiziki görüşmeler aracılığıyla sözlü, yazılı veya elektronik ortamda toplanmaktadır.
+                            </p>
+</div>
+</section>
+<hr class="border-gray-100 dark:border-gray-800"/>
+<!-- Privacy Policy Section -->
+<section class="scroll-mt-32" id="gizlilik">
+<div class="flex items-center gap-3 mb-6">
+<div class="p-2 bg-green-100 dark:bg-green-900/30 rounded-lg text-green-600 dark:text-green-400">
+<span class="material-symbols-outlined">lock</span>
+</div>
+<h2 class="text-2xl font-bold text-text-dark dark:text-white">Gizlilik Politikası</h2>
+</div>
+<div class="prose prose-lg prose-slate dark:prose-invert max-w-none text-gray-600 dark:text-gray-300">
+<p>
+                                Orkide Psikoloji, danışan mahremiyetine en üst düzeyde önem verir. Tarafımızca yürütülen tüm seanslar ve görüşmeler, meslek etiği ilkeleri çerçevesinde tam bir gizlilik içinde gerçekleştirilir.
+                            </p>
+<p class="mt-4">
+                                Toplanan verileriniz, yasal zorunluluklar (örneğin; kişinin kendisine veya başkasına zarar verme ihtimali gibi hayati durumlar veya mahkeme kararı) haricinde hiçbir koşulda üçüncü şahıslarla paylaşılmaz. Dijital ortamda tutulan veriler, endüstri standardı şifreleme yöntemleri ile korunmaktadır.
+                            </p>
+</div>
+</section>
+<hr class="border-gray-100 dark:border-gray-800"/>
+<!-- Cookie Policy Section -->
+<section class="scroll-mt-32" id="cerez">
+<div class="flex items-center gap-3 mb-6">
+<div class="p-2 bg-orange-100 dark:bg-orange-900/30 rounded-lg text-orange-600 dark:text-orange-400">
+<span class="material-symbols-outlined">cookie</span>
+</div>
+<h2 class="text-2xl font-bold text-text-dark dark:text-white">Çerez Politikası</h2>
+</div>
+<div class="prose prose-lg prose-slate dark:prose-invert max-w-none text-gray-600 dark:text-gray-300">
+<p>
+                                Web sitemizde kullanıcı deneyimini iyileştirmek, site trafiğini analiz etmek ve performansı artırmak amacıyla çerezler (cookies) kullanılmaktadır. Çerezler, tarayıcınız aracılığıyla cihazınıza yerleştirilen küçük metin dosyalarıdır.
+                            </p>
+<div class="bg-gray-50 dark:bg-[#2a1625] border border-gray-100 dark:border-gray-800 rounded-xl p-6 mt-6">
+<h4 class="font-bold text-text-dark dark:text-white mb-3">Kullandığımız Çerez Türleri:</h4>
+<div class="space-y-4">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-muted shrink-0">check_circle</span>
+<div>
+<span class="font-semibold block text-text-dark dark:text-white">Zorunlu Çerezler</span>
+<span class="text-sm">Sitenin temel fonksiyonlarının çalışması için gereklidir.</span>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-muted shrink-0">analytics</span>
+<div>
+<span class="font-semibold block text-text-dark dark:text-white">Analiz Çerezleri</span>
+<span class="text-sm">Ziyaretçi sayıları ve trafik kaynaklarını ölçmemize yarar.</span>
+</div>
+</div>
+</div>
+</div>
+<p class="mt-4 text-sm text-muted">
+                                Tarayıcı ayarlarınızdan çerez tercihlerinizi dilediğiniz zaman değiştirebilirsiniz. Ancak, zorunlu çerezleri engellemeniz durumunda sitenin bazı özellikleri çalışmayabilir.
+                            </p>
+</div>
+</section>
+<hr class="border-gray-100 dark:border-gray-800"/>
+<!-- Contact Section -->
+<section class="scroll-mt-32" id="iletisim">
+<div class="bg-gradient-to-br from-primary/10 via-background-light to-background-light dark:from-primary/20 dark:to-background-dark rounded-2xl p-8 border border-primary/20">
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="flex-1">
+<h2 class="text-2xl font-bold text-text-dark dark:text-white mb-3">Veri Sahibi Olarak Haklarınız</h2>
+<p class="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
+                                        KVKK'nın 11. maddesi uyarınca; kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, işlenme amacını öğrenme, eksik/yanlış işlenmişse düzeltilmesini isteme haklarına sahipsiniz.
+                                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white font-bold py-3 px-6 rounded-lg transition-colors" href="mailto:kvkk@orkidepsikoloji.com">
+<span class="material-symbols-outlined">mail</span>
+                                            Başvuru Yapın
+                                        </a>
+<button class="inline-flex items-center justify-center gap-2 bg-white dark:bg-white/10 hover:bg-gray-50 dark:hover:bg-white/20 text-text-dark dark:text-white border border-gray-200 dark:border-gray-700 font-medium py-3 px-6 rounded-lg transition-colors">
+<span class="material-symbols-outlined">download</span>
+                                            Başvuru Formunu İndir
+                                        </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-white dark:bg-[#1a0c15] border-t border-gray-100 dark:border-gray-800 mt-12">
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12">
+<div class="col-span-1 md:col-span-2">
+<div class="flex items-center gap-2 mb-4">
+<div class="flex items-center justify-center size-8 bg-primary/10 rounded-full text-primary">
+<span class="material-symbols-outlined text-xl">psychology_alt</span>
+</div>
+<h3 class="font-bold text-xl text-text-dark dark:text-white">Orkide Psikoloji</h3>
+</div>
+<p class="text-muted text-sm leading-relaxed max-w-sm mb-6">
+                        Modern psikoloji yaklaşımlarıyla, zihinsel sağlığınızı korumak ve iyileştirmek için yanınızdayız. Etik, şeffaf ve güvenilir danışmanlık hizmeti.
+                    </p>
+<div class="flex gap-4">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">Instagram</span>
+<svg class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.36-.2 6.78-2.618 6.98-6.98.058-1.28.072-1.689.072-4.948 0-3.259-.014-3.667-.072-4.947-.2-4.361-2.618-6.78-6.98-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<span class="sr-only">Twitter</span>
+<svg class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"></path></svg>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-text-dark dark:text-white mb-4">Hızlı Erişim</h4>
+<ul class="space-y-3 text-sm">
+<li><a class="text-muted hover:text-primary transition-colors" href="#">Ana Sayfa</a></li>
+<li><a class="text-muted hover:text-primary transition-colors" href="#">Hizmetlerimiz</a></li>
+<li><a class="text-muted hover:text-primary transition-colors" href="#">Uzmanlarımız</a></li>
+<li><a class="text-muted hover:text-primary transition-colors" href="#">Blog</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-text-dark dark:text-white mb-4">İletişim</h4>
+<ul class="space-y-3 text-sm">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[20px] mt-0.5">location_on</span>
+<span class="text-muted">Nişantaşı Mah. Valikonağı Cad. No:12 D:5, Şişli/İstanbul</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">call</span>
+<a class="text-muted hover:text-primary transition-colors" href="tel:+902120000000">+90 (212) 000 00 00</a>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[20px]">mail</span>
+<a class="text-muted hover:text-primary transition-colors" href="mailto:info@orkidepsikoloji.com">info@orkidepsikoloji.com</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-gray-100 dark:border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-xs text-muted">
+                    © 2023 Orkide Psikoloji. Tüm hakları saklıdır.
+                </p>
+<div class="flex gap-6 text-xs text-muted">
+<a class="hover:text-primary transition-colors" href="#">Kullanım Koşulları</a>
+<a class="hover:text-primary transition-colors" href="#">Gizlilik Politikası</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hizmetler - Orkide Psikoloji</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1152d4",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+              "card-light": "#ffffff",
+              "card-dark": "#1a2332",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#111318] dark:text-gray-100 min-h-screen flex flex-col font-display transition-colors duration-200">
+<!-- Navbar -->
+<header class="sticky top-0 z-50 w-full border-b border-[#f0f2f4] dark:border-gray-800 bg-card-light dark:bg-card-dark shadow-sm">
+<div class="px-4 lg:px-40 flex justify-center">
+<div class="flex flex-1 max-w-[960px] items-center justify-between py-3 h-16">
+<!-- Logo Area -->
+<div class="flex items-center gap-3 text-[#111318] dark:text-white">
+<div class="text-primary size-6 flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">psychology_alt</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Orkide Psikoloji</h2>
+</div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+<div class="flex items-center gap-6">
+<a class="text-[#111318] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Hakkımda</a>
+<a class="text-[#111318] dark:text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Hizmetler</a>
+<a class="text-[#111318] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Blog</a>
+<a class="text-[#111318] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">İletişim</a>
+</div>
+<button class="bg-primary hover:bg-blue-700 text-white text-sm font-bold h-10 px-5 rounded-lg transition-colors shadow-md shadow-blue-500/20">
+                        Randevu Al
+                    </button>
+</div>
+<!-- Mobile Menu Icon (Placeholder) -->
+<button class="md:hidden text-[#111318] dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col items-center w-full px-4 lg:px-40 py-8">
+<div class="w-full max-w-[960px] flex flex-col gap-8">
+<!-- Page Heading -->
+<div class="flex flex-col gap-4 py-4 md:py-8 animate-in fade-in slide-in-from-bottom-4 duration-700">
+<h1 class="text-[#111318] dark:text-white text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]">
+                    Hizmetlerimiz
+                </h1>
+<p class="text-[#616f89] dark:text-gray-400 text-lg font-normal leading-relaxed max-w-2xl">
+                    Bireysel ihtiyaçlarınıza özel, kanıta dayalı ve şefkatli psikiyatrik destek süreçleri. Sizin için en uygun tedavi planını birlikte oluşturuyoruz.
+                </p>
+</div>
+<!-- Service Cards Container -->
+<div class="grid grid-cols-1 gap-6">
+<!-- Card 1: Psikiyatrik Değerlendirme -->
+<div class="group relative overflow-hidden rounded-2xl border border-gray-200 dark:border-gray-800 bg-card-light dark:bg-card-dark p-6 md:p-10 shadow-sm hover:shadow-lg transition-all duration-300 hover:border-primary/30">
+<div class="absolute top-0 left-0 w-1 h-full bg-primary/0 group-hover:bg-primary transition-all duration-300"></div>
+<div class="flex flex-col lg:flex-row gap-10">
+<!-- Left: Content -->
+<div class="flex flex-col gap-6 flex-1">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 text-primary mb-1">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+<span class="text-xs font-bold uppercase tracking-wider text-primary/80 bg-primary/10 px-2 py-1 rounded">İlk Başvuru</span>
+</div>
+<h2 class="text-[#111318] dark:text-white text-2xl md:text-3xl font-bold leading-tight">
+                                    Psikiyatrik Değerlendirme
+                                </h2>
+<p class="text-[#616f89] dark:text-gray-400 text-base leading-relaxed">
+                                    İlk kez başvuran danışanlar için kapsamlı ruh sağlığı değerlendirmesi. Geçmişinizi, mevcut şikayetlerinizi ve ihtiyaçlarınızı anlamak için yapılan detaylı ve yapılandırılmış bir görüşme sürecidir. Tanı ve tedavi planı bu seansta şekillenir.
+                                </p>
+</div>
+<button class="flex w-fit items-center justify-center rounded-lg h-12 px-6 bg-primary hover:bg-blue-700 text-white text-base font-bold transition-colors shadow-lg shadow-blue-500/20 mt-2">
+                                Randevu Al
+                            </button>
+</div>
+<!-- Right: Details Grid -->
+<div class="flex-1 lg:max-w-[360px] flex flex-col gap-4">
+<!-- Detail Item -->
+<div class="flex items-start gap-4 rounded-xl bg-background-light dark:bg-[#131b29] p-4 border border-transparent dark:border-gray-800">
+<div class="text-[#111318] dark:text-white bg-white dark:bg-gray-800 p-2 rounded-lg shadow-sm">
+<span class="material-symbols-outlined">account_circle</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-[#111318] dark:text-white text-sm font-bold">Kimler İçin?</h3>
+<p class="text-[#616f89] dark:text-gray-400 text-sm">İlk kez randevu alanlar, yeni tanı arayanlar veya ikinci görüş almak isteyenler.</p>
+</div>
+</div>
+<!-- Detail Item -->
+<div class="flex items-start gap-4 rounded-xl bg-background-light dark:bg-[#131b29] p-4 border border-transparent dark:border-gray-800">
+<div class="text-[#111318] dark:text-white bg-white dark:bg-gray-800 p-2 rounded-lg shadow-sm">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-[#111318] dark:text-white text-sm font-bold">Süre</h3>
+<p class="text-[#616f89] dark:text-gray-400 text-sm">60 Dakika</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2: İlaç Yönetimi ve Takibi -->
+<div class="group relative overflow-hidden rounded-2xl border border-gray-200 dark:border-gray-800 bg-card-light dark:bg-card-dark p-6 md:p-10 shadow-sm hover:shadow-lg transition-all duration-300 hover:border-primary/30">
+<div class="absolute top-0 left-0 w-1 h-full bg-primary/0 group-hover:bg-primary transition-all duration-300"></div>
+<div class="flex flex-col lg:flex-row gap-10">
+<!-- Left: Content -->
+<div class="flex flex-col gap-6 flex-1">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-3 text-primary mb-1">
+<span class="material-symbols-outlined text-3xl">medication</span>
+<span class="text-xs font-bold uppercase tracking-wider text-primary/80 bg-primary/10 px-2 py-1 rounded">Takip</span>
+</div>
+<h2 class="text-[#111318] dark:text-white text-2xl md:text-3xl font-bold leading-tight">
+                                    İlaç Yönetimi ve Takibi
+                                </h2>
+<p class="text-[#616f89] dark:text-gray-400 text-base leading-relaxed">
+                                    Mevcut tedavi planınızın etkinliğini izlemek, yan etkileri değerlendirmek ve gerekli doz ayarlamalarını yapmak için düzenlenen kontrol seanslarıdır. İyileşme sürecinizin istikrarlı devam etmesini sağlar.
+                                </p>
+</div>
+<button class="flex w-fit items-center justify-center rounded-lg h-12 px-6 bg-primary hover:bg-blue-700 text-white text-base font-bold transition-colors shadow-lg shadow-blue-500/20 mt-2">
+                                Randevu Al
+                            </button>
+</div>
+<!-- Right: Details Grid -->
+<div class="flex-1 lg:max-w-[360px] flex flex-col gap-4">
+<!-- Detail Item -->
+<div class="flex items-start gap-4 rounded-xl bg-background-light dark:bg-[#131b29] p-4 border border-transparent dark:border-gray-800">
+<div class="text-[#111318] dark:text-white bg-white dark:bg-gray-800 p-2 rounded-lg shadow-sm">
+<span class="material-symbols-outlined">clinical_notes</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-[#111318] dark:text-white text-sm font-bold">Kimler İçin?</h3>
+<p class="text-[#616f89] dark:text-gray-400 text-sm">Mevcut hastalar, düzenli ilaç kullananlar ve takip tedavisi görenler.</p>
+</div>
+</div>
+<!-- Detail Item -->
+<div class="flex items-start gap-4 rounded-xl bg-background-light dark:bg-[#131b29] p-4 border border-transparent dark:border-gray-800">
+<div class="text-[#111318] dark:text-white bg-white dark:bg-gray-800 p-2 rounded-lg shadow-sm">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="text-[#111318] dark:text-white text-sm font-bold">Süre</h3>
+<p class="text-[#616f89] dark:text-gray-400 text-sm">30 Dakika</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Additional Info Section (Optional for context) -->
+<div class="mt-8 rounded-xl bg-blue-50 dark:bg-blue-900/10 border border-blue-100 dark:border-blue-900/30 p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="bg-primary/10 p-3 rounded-full text-primary shrink-0">
+<span class="material-symbols-outlined">info</span>
+</div>
+<div>
+<h3 class="text-[#111318] dark:text-white font-bold text-lg">Sigorta ve Ödeme</h3>
+<p class="text-[#616f89] dark:text-gray-400 text-sm mt-1">Özel sağlık sigortaları ile anlaşmamız hakkında bilgi almak için iletişime geçebilirsiniz.</p>
+</div>
+</div>
+<a class="text-primary font-bold text-sm whitespace-nowrap hover:underline" href="#">
+                    Detaylı Bilgi →
+                </a>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="mt-auto border-t border-[#f0f2f4] dark:border-gray-800 bg-card-light dark:bg-card-dark">
+<div class="px-4 lg:px-40 flex justify-center py-12">
+<div class="flex flex-col gap-8 max-w-[960px] w-full items-center text-center">
+<!-- Footer Links -->
+<div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
+<a class="text-[#616f89] dark:text-gray-400 text-sm font-medium hover:text-primary transition-colors" href="#">Gizlilik Politikası</a>
+<a class="text-[#616f89] dark:text-gray-400 text-sm font-medium hover:text-primary transition-colors" href="#">Aydınlatma Metni</a>
+<a class="text-[#616f89] dark:text-gray-400 text-sm font-medium hover:text-primary transition-colors" href="#">İletişim</a>
+<a class="text-[#616f89] dark:text-gray-400 text-sm font-medium hover:text-primary transition-colors" href="#">Sıkça Sorulan Sorular</a>
+</div>
+<!-- Copyright -->
+<div class="flex flex-col gap-2 items-center">
+<div class="flex items-center gap-2 text-[#111318] dark:text-gray-300 opacity-60 grayscale hover:grayscale-0 transition-all">
+<span class="material-symbols-outlined text-lg">psychology_alt</span>
+<span class="font-bold text-sm">Orkide Psikoloji</span>
+</div>
+<p class="text-[#9aa2b1] dark:text-gray-600 text-xs font-normal">© 2024 Orkide Psikoloji. Tüm hakları saklıdır.</p>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
